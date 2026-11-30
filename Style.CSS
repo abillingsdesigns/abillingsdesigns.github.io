@@ -61,11 +61,13 @@ margin: 0px;
     max-width: 100%;
     height: auto;
 }
-.hero-statement{
-font-family: "Montserrat";
-font-size: 75px;
-color: rgb(236, 108, 17);
+.about {
+font-family: "Beatle";
+font-size: 160px;
+font-weight: 100;
+color: #ffb6da;
 text-align: center;
+margin: -50px 0px -100px -50px;
 }
 .Header-1 {
     font-size: 60px;
@@ -202,10 +204,6 @@ text-align: center;
 .sociallinks:hover {
     color:#f26a24;
 }
-.image1 {
-    max-width: 25%;
-    height:auto;
-}
 .columns1 {
     display: flex;
     flex-direction: column;
@@ -288,6 +286,15 @@ margin: -100px 0px -100px -50px;
     flex-direction: column;
     gap: 0px;
 }
+.bluesky3 {
+    background-image: url("assets/BlueSkyMain.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    background-position: 0px -240px;
+}
 .homesection1 {
     background-image: url("assets/HomeSection1.png");
     background-size: 100%;
@@ -327,6 +334,46 @@ margin: -100px 0px -100px -50px;
 .glass-button:hover > a > svg > path {
     fill: #f7f2d5;
 }
+.glass-button2 {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(2px);
+    font-size: 24px;
+    border-color: #ffb6da;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 100px;
+    padding: 30px 30px 20px 30px;
+    position: absolute;
+    height: 40px;
+    line-height: normal;
+    margin-top: 30px;
+}
+.glass-button2:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(2px);
+    font-size: 24px;
+    color:#f7f2d5;
+    cursor: pointer;
+    fill: #f7f2d5;
+    border-color: #f7f2d5;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 100px;
+    padding: 30px 30px 20px 30px;
+    position: absolute;
+    height: 40px;
+    line-height: normal;
+    margin-top: 30px;
+}
+.glass-button2:hover > a > svg > path {
+    fill: #f7f2d5;
+}
+.PClink {
+    fill: #f7f2d5;
+}
+.PClink:hover > a > svg > path {
+    fill: #ffb6da;
+}
 .green {
     background-color:#419B37;
     overflow-x: auto;
@@ -358,6 +405,7 @@ margin: -100px 0px -100px -50px;
 .printclub {
     background-image: url("assets/BlueBG.png");
     background-size: 100%;
+    background-repeat: no-repeat;
 }
 .pcimgandtext {
      display: flex;
@@ -372,7 +420,8 @@ margin: -100px 0px -100px -50px;
     display: flex;
     flex-direction: row;
     justify-content: center;
-    margin: 72px;
+    padding: 72px;
+    margin: 0px;
 }
 .pcimg {
     width: 30%;
@@ -400,6 +449,179 @@ text-align:justify;
     background-image: url(assets/BlueSky.jpg);
     background-repeat: no-repeat;
     background-size: 100%;
+}
+.image1 {
+    max-width: 23%;
+    height:auto;
+    border-radius: 30px;
+    transform: rotate(-6.75deg);
+    margin: 130px 0px 0px 200px;
+    z-index: 1;
+    filter: drop-shadow(0px 4px 4px #32313150);
+}
+.abttext {
+    font-size: 22px;
+    font-weight: 400;
+    text-align: justify;
+    color: #03529C;
+    background-color: #f7f2d5;
+    margin: 40px 240px 0px 0px;
+    border-radius: 30px;
+    padding: 25px 50px 25px 50px;
+    transform: rotate(5deg);
+}
+.hey {
+    color:#2CA8EB;
+    font-size: 58px;
+    margin: 0px 0px -15px 0px;
+}
+.abtduo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: -20px;
+}
+.abstar {
+    position: absolute;
+    bottom: -310px;
+    right: -100px;
+}
+.darkblue {
+    background-color: #004d93;
+}
+.aboutsection1 {
+    background-image: url("assets/bluescallop.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-top: 130px;
+    margin-bottom: -50px;
+}
+.ExpandEd {
+    font-size: 92px;
+    color:#f7f2d5;
+    font-weight:700;
+    display: flex;
+    flex-direction: row;
+    justify-content: flext-start;
+    padding: 140px 0px 0px 70px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+.ExpandEd2 {
+    font-size: 92px;
+    color:#f7f2d5;
+    font-weight:700;
+    display: flex;
+    flex-direction: row;
+    justify-content: flext-start;
+    padding: 0px 0px 0px 70px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+}
+.designex {
+    font-size: 24px;
+    color: #ffb6da;
+    line-height: 200%;
+}
+.jobtitle {
+    font-size: 36px;
+    color:#f7f2d5;
+    margin: 0px;
+    font-weight: 400;
+    line-height: 130%
+
+}
+.ExpandEdFlex {
+    display: flex;
+    flex-direction: column;
+    margin-left: 130px;
+}
+.ExpRows {
+    display: flex;
+    flex-direction: row;
+    margin-right: 130px;
+    gap: 60px;
+    padding-bottom: 100px;
+}
+.skills {
+    background-color:#419B37;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.greentop {
+    width: 100%;
+    z-index: 1;
+    margin-bottom: -10px;
+}
+.greenbottom {
+    width: 100%;
+    z-index: 1;
+margin-top: -10px;
+}
+.skillslist {
+    color: #ffb6da;
+    font-size: 28px;
+    font-weight: 300;
+    column-count: 3;
+    column-gap: 120px;
+    line-height: 56px;
+    margin-left: 150px;
+    margin-top: -20px;
+    padding-bottom: 60px;
+}
+.pinkstripes {
+    background-image: url("assets/Group\ 37.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-top: -54px;
+}
+.blueheading {
+     font-size: 200px;
+    color: #03529C;
+    font-weight: 400;
+    text-align: left;
+    margin: 0px 0px 32px;
+    line-height: 170px;
+    padding: 100px 50px 45px 50px;
+    letter-spacing: -12px;
+}
+.upto {
+    width: 250px;
+    border:#f7f2d5;
+    border-style: solid;
+    border-width: 20px;
+    border-radius: 40px;
+}
+.uptotext {
+    color:#03529C;
+    font-size: 24px;
+    width: 300px;
+    text-align: center;
+    line-height: 25px;
+}
+.heading {
+    font-size: 32px;
+    font-weight: 600;
+}
+.uptoflex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding-bottom: 150px;
+}
+.uptoduo {
+    display: flex;
+    flex-direction: column;
+}
+.whiteline {
+    width: 100%;
+    margin-top: -70px;
+}
+.socialsCTA {
+    color:#f7f2d5;
+    font-size: 96px;
+    font-weight: 700;
+    text-align: center;
 }
 @media screen and (min-width:320px)
 {
